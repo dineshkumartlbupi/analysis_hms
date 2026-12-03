@@ -34,7 +34,21 @@ dependencies:
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: ^1.0.8
-  webview_flutter: ^4.10.0
+
+  # WebView with documentStart script injection (required: the login page's
+  # own scripts must see the Notification shim before they run).
+  flutter_inappwebview: ^6.1.5
+
+  # Native push. Android System WebView has no Web Push API, so the FCM token
+  # is obtained natively and handed to the page.
+  firebase_core: ^3.8.0
+  firebase_messaging: ^15.1.5
+  flutter_local_notifications: ^18.0.1
+
+  # Stable per-install device id, OS settings deep-link, external links.
+  shared_preferences: ^2.3.3
+  permission_handler: ^11.3.1
+  url_launcher: ^6.3.1
 
 dev_dependencies:
   flutter_test:
